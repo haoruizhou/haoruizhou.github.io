@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Haorui Zhou | Data Engineer & Pilot</title>
+    <title>Haorui Zhou | Geospatial Strategist</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Updated Lucide CDN and added defer to ensure loading -->
     <script src="https://unpkg.com/lucide@latest"></script>
@@ -304,8 +304,8 @@
                 <span class="hidden md:inline">FLT_DECK_V1.0</span>
             </div>
             <div class="text-gray-400">
-                LAT: <span id="lat" class="text-blue-400">42.98N</span>
-                LON: <span id="lon" class="text-blue-400">081.24W</span>
+                LAT: <span id="lat" class="text-blue-400">45.42N</span>
+                LON: <span id="lon" class="text-blue-400">075.70W</span>
             </div>
         </div>
 
@@ -333,7 +333,7 @@
             <!-- Pilot Profile Header -->
             <div class="p-6 border-b border-gray-800">
                 <h1 class="text-2xl font-bold text-white mb-1">HAORUI ZHOU</h1>
-                <p class="text-xs text-gray-400 font-mono mb-3">DATA ENG // GEOSPATIAL // AWS</p>
+                <p class="text-xs text-gray-400 font-mono mb-3">GEOSPATIAL ENGINEERING // SPATIAL AI</p>
                 <div class="flex gap-2 text-xs font-mono">
                     <span class="px-2 py-0.5 bg-blue-900/50 text-blue-300 border border-blue-800 rounded">TC/FAA
                         PILOT</span>
@@ -356,7 +356,7 @@
                 </button>
                 <button onclick="switchView('logbook')"
                     class="w-full text-left px-4 py-3 rounded hover:bg-gray-800 border border-transparent hover:border-gray-600 text-gray-300 hover:text-amber-400 transition group flex justify-between items-center">
-                    <span>[3] EXP_LOGBOOK</span>
+                    <span>[3] EXPERIENCE</span>
                     <i data-lucide="book-open" class="w-4 h-4 opacity-50 group-hover:opacity-100"></i>
                 </button>
                 <button onclick="switchView('projects')"
@@ -364,9 +364,14 @@
                     <span>[4] PROJECTS</span>
                     <i data-lucide="folder-git-2" class="w-4 h-4 opacity-50 group-hover:opacity-100"></i>
                 </button>
+                <button onclick="switchView('about')"
+                    class="w-full text-left px-4 py-3 rounded hover:bg-gray-800 border border-transparent hover:border-gray-600 text-gray-300 hover:text-amber-400 transition group flex justify-between items-center">
+                    <span>[5] ABOUT / SKILLS</span>
+                    <i data-lucide="user" class="w-4 h-4 opacity-50 group-hover:opacity-100"></i>
+                </button>
                 <button onclick="switchView('comms')"
                     class="w-full text-left px-4 py-3 rounded hover:bg-gray-800 border border-transparent hover:border-gray-600 text-gray-300 hover:text-amber-400 transition group flex justify-between items-center">
-                    <span>[5] CONTACT/RESUME</span>
+                    <span>[6] CONTACT / RESUME</span>
                     <i data-lucide="radio" class="w-4 h-4 opacity-50 group-hover:opacity-100"></i>
                 </button>
             </nav>
@@ -379,7 +384,7 @@
                 </div>
                 <div class="flex justify-between mt-1">
                     <span>DATABASE</span>
-                    <span class="text-amber-400">M.Sc. LOADING...</span>
+                    <span class="text-amber-400">M.Sc. GISCIENCE</span>
                 </div>
             </div>
         </aside>
@@ -616,17 +621,22 @@
                                 <span>PILOT: <span class="text-white">HAORUI ZHOU</span></span>
                                 <span class="text-amber-400">RNP APCH</span>
                             </div>
+                            <p class="mb-2 text-[11px] text-teal-400/90">Geospatial Strategist · Geospatial Engineering &amp; Spatial AI</p>
                             <p class="mb-3 leading-relaxed">
-                                Geospatial data engineer specializing in cloud infrastructure, real-time telemetry, and autonomous driving pipelines. AWS · Python ETL · GIS · CAN-bus.
+                                Geospatial professional across spatial AI, data engineering, enterprise GIS, and technical leadership—from municipal systems and simulation-ready networks to mobility research and engineering telemetry.
                             </p>
-                            <div class="flex gap-2">
-                                <button onclick="switchView('research')"
+                            <div class="flex flex-wrap gap-2">
+                                <button onclick="switchView('logbook')"
                                     class="border border-gray-500 px-2 py-1 hover:bg-gray-700 hover:text-amber-400 transition text-[10px]">
-                                    > RESEARCH
+                                    > EXPERIENCE
                                 </button>
                                 <button onclick="switchView('projects')"
                                     class="border border-gray-500 px-2 py-1 hover:bg-gray-700 hover:text-blue-400 transition text-[10px]">
                                     > PROJECTS
+                                </button>
+                                <button onclick="switchView('research')"
+                                    class="border border-gray-500 px-2 py-1 hover:bg-gray-700 hover:text-pink-400 transition text-[10px]">
+                                    > RESEARCH
                                 </button>
                             </div>
                         </div>
@@ -644,6 +654,11 @@
                 <!-- Dynamic Content Loaded via JS -->
             </section>
 
+            <!-- SECTION: ABOUT -->
+            <section id="about" class="hidden p-8 max-w-5xl mx-auto">
+                <!-- Dynamic Content Loaded via JS -->
+            </section>
+
             <!-- SECTION: PROJECTS -->
             <section id="projects" class="hidden p-8 max-w-5xl mx-auto">
                 <div class="flex items-center gap-4 mb-8 border-b border-gray-700 pb-4">
@@ -655,6 +670,10 @@
                         <h2 class="text-2xl font-bold font-mono">TECHNICAL PROJECTS</h2>
                         <p class="text-gray-400 font-mono text-sm">MISSION LOGS // CLICK TO EXPAND</p>
                     </div>
+                </div>
+
+                <div id="project-filters" class="flex flex-wrap gap-2 mb-6 font-mono text-[10px]">
+                    <!-- Filter chips injected by JS -->
                 </div>
 
                 <div id="projects-grid" class="grid md:grid-cols-3 gap-4">
@@ -675,10 +694,15 @@
                             <span>EMAIL_UPLINK</span>
                             <span class="text-blue-400 group-hover:text-white">haorui2002@gmail.com</span>
                         </a>
-                        <a href="https://haorui-zhou.super.site" target="_blank"
+                        <a href="https://www.linkedin.com/in/haoruizhou/" target="_blank" rel="noopener noreferrer"
                             class="block p-3 bg-gray-800 hover:bg-gray-700 border border-gray-600 rounded flex justify-between items-center group">
-                            <span>WEBSITE_VECTOR</span>
-                            <span class="text-blue-400 group-hover:text-white">haorui-zhou.super.site</span>
+                            <span>LINKEDIN_UPLINK</span>
+                            <span class="text-blue-400 group-hover:text-white">linkedin.com/in/haoruizhou</span>
+                        </a>
+                        <a href="https://github.com/haoruizhou" target="_blank" rel="noopener noreferrer"
+                            class="block p-3 bg-gray-800 hover:bg-gray-700 border border-gray-600 rounded flex justify-between items-center group">
+                            <span>GITHUB_HANGAR</span>
+                            <span class="text-blue-400 group-hover:text-white">github.com/haoruizhou</span>
                         </a>
                         <a href="content/Haorui_Zhou_Resume.pdf" download
                             class="block p-3 bg-gray-800 hover:bg-gray-700 border border-gray-600 rounded flex justify-between items-center group">
@@ -740,10 +764,9 @@
     <footer
         class="fixed bottom-0 w-full bg-[#0f1115] border-t border-gray-800 h-8 flex items-center overflow-hidden z-50">
         <div class="whitespace-nowrap animate-marquee text-xs font-mono text-amber-400 px-4 flex gap-8">
-            <span id="metar-string">METAR CYXU 212055Z 27010KT 10SM CLR 15/10 A2992 RMK PYTHON_EXPERT CANBUS_READY
-                TELEMETRY_ACTIVE TC_FAA_PILOT</span>
-            <span class="text-gray-500">NOTAM: DATA PIPELINE DEPLOYED 2026</span>
-            <span class="text-blue-400">INFO: CAUSAL ANALYTICS READY</span>
+            <span id="metar-string">METAR CYOW 212055Z 27010KT 10SM CLR M04/M08 A2992 RMK SPATIAL_AI MOBILITY_RESEARCH GEOSPATIAL</span>
+            <span class="text-gray-500">NOTAM: PORTFOLIO REVISION DEC 2026</span>
+            <span class="text-blue-400">INFO: FOOD MAP LIVE MAPS.MLFPC.CA</span>
             <!-- Duplicate for infinite scroll illusion -->
             <span class="text-amber-400">METAR KSBA 212055Z 27010KT 10SM CLR 15/10 A2992 RMK PYTHON_EXPERT CANBUS_READY
                 TELEMETRY_ACTIVE TC_FAA_PILOT</span>
@@ -788,7 +811,95 @@
                 planeIcon.classList.add(destination);
             }
 
-            // Load Projects from Manifest
+            const PROJECT_CATEGORIES = [
+                'All',
+                'Geospatial Engineering',
+                'Spatial AI',
+                'Web GIS',
+                'Transportation',
+                'Research',
+                'Engineering Leadership',
+                'Independent Development'
+            ];
+
+            let allProjects = [];
+            let activeProjectFilter = 'All';
+
+            function projectThemeClasses(p) {
+                const colors = {
+                    blue: { border: 'border-blue-500', hover: 'group-hover:text-blue-400', bg: 'bg-blue-900/50', btnText: 'text-blue-300', btnBorder: 'border-blue-800', btnHover: 'group-hover:bg-blue-600' },
+                    green: { border: 'border-green-500', hover: 'group-hover:text-green-400', bg: 'bg-green-900/50', btnText: 'text-green-300', btnBorder: 'border-green-800', btnHover: 'group-hover:bg-green-600' },
+                    amber: { border: 'border-amber-500', hover: 'group-hover:text-amber-400', bg: 'bg-amber-900/50', btnText: 'text-amber-300', btnBorder: 'border-amber-800', btnHover: 'group-hover:bg-amber-600' },
+                    pink: { border: 'border-pink-500', hover: 'group-hover:text-pink-400', bg: 'bg-pink-900/50', btnText: 'text-pink-300', btnBorder: 'border-pink-800', btnHover: 'group-hover:bg-pink-600' }
+                };
+                const isHex = p.theme && p.theme.startsWith('#');
+                if (isHex) {
+                    return {
+                        border: `border-[${p.theme}]`,
+                        hover: `group-hover:text-[${p.theme}]`,
+                        bg: `bg-[${p.theme}]/20`,
+                        btnText: `text-[${p.theme}]`,
+                        btnBorder: `border-[${p.theme}]/50`,
+                        btnHover: `group-hover:bg-[${p.theme}]`
+                    };
+                }
+                return (p.theme && colors[p.theme]) ? colors[p.theme] : colors.blue;
+            }
+
+            function renderProjectFilters() {
+                const bar = document.getElementById('project-filters');
+                if (!bar) return;
+                bar.innerHTML = PROJECT_CATEGORIES.map(cat => {
+                    const active = cat === activeProjectFilter;
+                    return `<button type="button" data-cat="${cat}" class="px-2 py-1 rounded border transition ${active ? 'border-amber-400 text-amber-400 bg-amber-900/20' : 'border-gray-700 text-gray-400 hover:border-gray-500 hover:text-white'}">${cat.toUpperCase()}</button>`;
+                }).join('');
+                bar.querySelectorAll('button').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        activeProjectFilter = btn.getAttribute('data-cat');
+                        renderProjectFilters();
+                        renderProjectGrid();
+                    });
+                });
+            }
+
+            function renderProjectGrid() {
+                const grid = document.getElementById('projects-grid');
+                if (!grid) return;
+                const list = [...allProjects].sort((a, b) => (a.sort || 99) - (b.sort || 99));
+                const filtered = activeProjectFilter === 'All'
+                    ? list
+                    : list.filter(p => (p.categories || []).includes(activeProjectFilter));
+
+                if (!filtered.length) {
+                    grid.innerHTML = `<div class="text-gray-500 col-span-3 text-center font-mono text-sm py-8">NO PROJECTS IN CATEGORY: ${activeProjectFilter}</div>`;
+                    return;
+                }
+
+                grid.innerHTML = filtered.map(p => {
+                    const theme = projectThemeClasses(p);
+                    const cats = (p.categories || []).slice(0, 2).join(' · ');
+                    const status = p.status ? `<span class="text-[9px] text-gray-500 uppercase tracking-wide">${p.status}</span>` : '';
+                    const featured = p.featured ? '<span class="text-[9px] text-amber-500 ml-2">FEATURED</span>' : '';
+
+                    return `
+                    <div class="bg-gray-900 border-l-4 ${theme.border} p-4 cursor-pointer hover:bg-gray-800 transition group flex flex-col h-full relative" onclick="openProjectModal('${p.id}')">
+                        <div class="flex justify-between items-start gap-2">
+                            <h4 class="font-bold text-white font-mono mb-1 text-sm leading-snug ${theme.hover}">${p.title}</h4>
+                            <i data-lucide="maximize-2" class="w-4 h-4 text-gray-600 shrink-0 ${theme.hover}"></i>
+                        </div>
+                        <div class="mb-2">${status}${featured}</div>
+                        <p class="text-[10px] text-gray-500 mb-1">${cats}</p>
+                        <p class="text-xs text-gray-400 mb-2">${p.tech_stack}</p>
+                        <p class="text-sm text-gray-300 mb-6 flex-1">${p.description}</p>
+                        <div class="mt-auto">
+                            <span class="text-[10px] font-mono ${theme.bg} ${theme.btnText} px-2 py-1 border ${theme.btnBorder} rounded ${theme.btnHover} group-hover:text-white transition">[ DETAILS ]</span>
+                        </div>
+                    </div>`;
+                }).join('');
+
+                if (typeof lucide !== 'undefined') lucide.createIcons();
+            }
+
             async function loadProjects() {
                 const grid = document.getElementById('projects-grid');
                 if (!grid) return;
@@ -796,54 +907,32 @@
                 try {
                     const response = await fetch('content/projects_manifest.json');
                     if (!response.ok) throw new Error('Failed to load projects manifest');
-                    const projects = await response.json();
-
-                    grid.innerHTML = projects.map(p => {
-                        // Theme Colors Mapping
-                        const colors = {
-                            blue: { border: 'border-blue-500', text: 'text-blue-400', hover: 'group-hover:text-blue-400', bg: 'bg-blue-900/50', btnText: 'text-blue-300', btnBorder: 'border-blue-800', btnHover: 'group-hover:bg-blue-600' },
-                            green: { border: 'border-green-500', text: 'text-green-400', hover: 'group-hover:text-green-400', bg: 'bg-green-900/50', btnText: 'text-green-300', btnBorder: 'border-green-800', btnHover: 'group-hover:bg-green-600' },
-                            amber: { border: 'border-amber-500', text: 'text-amber-400', hover: 'group-hover:text-amber-400', bg: 'bg-amber-900/50', btnText: 'text-amber-300', btnBorder: 'border-amber-800', btnHover: 'group-hover:bg-amber-600' }
-                        };
-
-                        // Check if theme is a hex color or predefined
-                        let isHex = p.theme && p.theme.startsWith('#');
-                        let theme = isHex ? {
-                            border: `border-[${p.theme}]`,
-                            text: `text-[${p.theme}]`,
-                            hover: `group-hover:text-[${p.theme}]`,
-                            bg: `bg-[${p.theme}]/20`,
-                            btnText: `text-[${p.theme}]`,
-                            btnBorder: `border-[${p.theme}]/50`,
-                            btnHover: `group-hover:bg-[${p.theme}]`
-                        } : (p.theme && colors[p.theme] ? colors[p.theme] : colors['blue']);
-
-                        return `
-                    <div class="bg-gray-900 border-l-4 ${theme.border} p-4 cursor-pointer hover:bg-gray-800 transition group flex flex-col h-full relative" onclick="openProjectModal('${p.id}')">
-                        <div class="flex justify-between items-start">
-                            <h4 class="font-bold text-white font-mono mb-2 ${theme.hover}">${p.title}</h4>
-                            <i data-lucide="maximize-2" class="w-4 h-4 text-gray-600 ${theme.hover}"></i>
-                        </div>
-                        <p class="text-xs text-gray-400 mb-2">${p.tech_stack}</p>
-                        <p class="text-sm text-gray-300 mb-6">${p.description}</p>
-
-                        <div class="mt-auto">
-                                <span class="text-[10px] font-mono ${theme.bg} ${theme.btnText} px-2 py-1 border ${theme.btnBorder} rounded ${theme.btnHover} group-hover:text-white transition">
-                                [ READ LOG ]
-                            </span>
-                        </div>
-                    </div>
-                    `;
-                    }).join('');
-
-                    // Re-init icons for new elements
-                    if (typeof lucide !== 'undefined') {
-                        lucide.createIcons();
-                    }
-
+                    allProjects = await response.json();
+                    renderProjectFilters();
+                    renderProjectGrid();
                 } catch (error) {
                     console.error("Project Load Error:", error);
                     grid.innerHTML = `<div class="text-red-500 col-span-3 text-center">SYSTEM ERROR: PROJECT MANIFEST UNREACHABLE</div>`;
+                }
+            }
+
+            async function loadAboutSection() {
+                const section = document.getElementById('about');
+                if (!section) return;
+                try {
+                    const [aboutRes, skillsRes] = await Promise.all([
+                        fetch('content/about.md'),
+                        fetch('content/skills.md')
+                    ]);
+                    if (!aboutRes.ok) throw new Error('about.md failed');
+                    const aboutText = await aboutRes.text();
+                    const skillsText = skillsRes.ok ? await skillsRes.text() : '';
+                    const combined = aboutText.replace('<div id="skills-mount"></div>', `<div class="mt-8">${skillsText}</div>`);
+                    section.innerHTML = typeof marked !== 'undefined' ? marked.parse(combined) : combined;
+                    if (typeof lucide !== 'undefined') lucide.createIcons();
+                } catch (error) {
+                    console.error(error);
+                    section.innerHTML = `<div class="text-red-500 font-mono">FAILED TO LOAD ABOUT</div>`;
                 }
             }
 
@@ -878,6 +967,7 @@
             // Initialize Sections
             loadSectionContent('research');
             loadSectionContent('logbook');
+            loadAboutSection();
             loadProjects();
 
             // Zulu Clock
@@ -893,7 +983,7 @@
             // Navigation Logic
             switchView = function (viewId) {
                 // Hide all sections
-                const sections = ['chart', 'research', 'logbook', 'projects', 'comms'];
+                const sections = ['chart', 'research', 'logbook', 'about', 'projects', 'comms'];
                 sections.forEach(s => {
                     const el = document.getElementById(s);
                     if (el) el.classList.add('hidden');
@@ -932,9 +1022,8 @@
 
             // Coordinate update simulation (just for fun visual effect)
             setInterval(() => {
-                // Coordinates for London, ON
-                const latBase = 42.98;
-                const lonBase = 81.24;
+                const latBase = 45.421;
+                const lonBase = 75.697;
                 const jitterLat = (Math.random() * 0.0001).toFixed(4);
                 const jitterLon = (Math.random() * 0.0001).toFixed(4);
                 const latEl = document.getElementById('lat');
@@ -950,7 +1039,7 @@
             const min = date.getUTCMinutes().toString().padStart(2, '0');
             const metarTime = `${day}${hour}${min}Z`;
 
-            const metarString = `METAR CYXU ${metarTime} 09005KT CAVOK 25/15 Q1013 RMK DATA_ENG TELEMETRY_SPEC PYTHON_DEV`;
+            const metarString = `METAR CYOW ${metarTime} 09005KT CAVOK M04/M08 Q1013 RMK SPATIAL_AI GEOSPATIAL_ENG GIS_STRATEGIST`;
             const metarEl = document.getElementById('metar-string');
             if (metarEl) metarEl.innerText = metarString;
 

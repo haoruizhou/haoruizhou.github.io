@@ -1,44 +1,167 @@
 [
   {
+    "id": "pecan",
+    "title": "PROJECT PECAN",
+    "tech_stack": "React · CAN · telemetry",
+    "description": "Technical leadership and full-stack diagnostics for wireless vehicle telemetry—replacing proprietary hardware with an open, team-accessible platform.",
+    "theme": "blue",
+    "categories": ["Engineering Leadership", "Transportation"],
+    "status": "Public",
+    "featured": true,
+    "sort": 1
+  },
+  {
+    "id": "food-map",
+    "title": "LONDON–MIDDLESEX FOOD MAP",
+    "tech_stack": "Leaflet · Cloudflare Pages · automation",
+    "description": "Public web GIS for the Middlesex London Food Policy Council—interactive access to community food resources with community-submitted updates.",
+    "theme": "amber",
+    "categories": ["Web GIS"],
+    "status": "Live",
+    "featured": true,
+    "sort": 2
+  },
+  {
     "id": "lappy",
-    "title": "LAPPY — AI DATA BOT",
-    "tech_stack": "Python / LangGraph / Slack API / Gemini",
-    "description": "AI agent that takes natural language from engineers in Slack, generates Python to query telemetry databases, and returns insights and plots.",
-    "theme": "green"
+    "title": "LAPPY — TELEMETRY AI",
+    "tech_stack": "Python · LangGraph · Slack · LLMs",
+    "description": "Natural-language interface for engineers to query and visualize vehicle telemetry without writing code.",
+    "theme": "green",
+    "categories": ["Spatial AI", "Engineering Leadership"],
+    "status": "Deployed",
+    "featured": true,
+    "sort": 3
+  },
+  {
+    "id": "winter-mobility",
+    "title": "WINTER WEATHER & MOBILITY",
+    "tech_stack": "Python · GIS · spatial statistics",
+    "description": "Peer-reviewed study of snowfall impacts on travel volume and vehicle-kilometres in the Greater Toronto Area using aggregated mobility data.",
+    "theme": "pink",
+    "categories": ["Research", "Transportation", "Spatial AI"],
+    "status": "Published",
+    "featured": true,
+    "sort": 4
   },
   {
     "id": "geomate",
-    "title": "GEOMATE XODR PIPELINE",
-    "tech_stack": "Python / AWS / Terraform / OSM",
-    "description": "End-to-end pipeline generating simulation-ready OpenDRIVE road networks from raw geospatial data for autonomous driving validation in CARLA.",
-    "theme": "#00b4d8"
+    "title": "SIMULATION-READY ROAD NETWORKS",
+    "tech_stack": "Python · PostGIS · cloud · OSM",
+    "description": "Geospatial data engineering for simulation-ready road networks and large-scale spatial data processing.",
+    "theme": "#00b4d8",
+    "categories": ["Geospatial Engineering", "Transportation"],
+    "status": "Professional",
+    "featured": false,
+    "sort": 5
   },
   {
-    "id": "pecan",
-    "title": "PROJECT PECAN",
-    "tech_stack": "React / C++ / CAN BUS",
-    "description": "Browser-based diagnostic platform for racing telemetry. Real-time CAN-bus decoding.",
-    "theme": "blue"
+    "id": "spatial-data-engineering",
+    "title": "SPATIAL DATA ENGINEERING",
+    "tech_stack": "Python · PostGIS · GeoParquet · AWS",
+    "description": "Spatial indexing, columnar formats, cloud object storage, and automated transformation for large geospatial workloads.",
+    "theme": "blue",
+    "categories": ["Geospatial Engineering"],
+    "status": "Competency",
+    "featured": false,
+    "sort": 6
   },
   {
-    "id": "sandbox",
-    "title": "WFR SANDBOX",
-    "tech_stack": "Python / Slack API / AI",
-    "description": "AI-driven interface generating Python code to query telemetry databases via Slack.",
-    "theme": "green"
+    "id": "traffic-simulation",
+    "title": "MOBILITY DEMAND & SIMULATION",
+    "tech_stack": "Python · SUMO · OSM · GIS",
+    "description": "Integrating origin–destination demand with network representations for microscopic traffic simulation workflows.",
+    "theme": "#00b4d8",
+    "categories": ["Transportation", "Geospatial Engineering"],
+    "status": "Experience",
+    "featured": false,
+    "sort": 7
   },
-    {
+  {
+    "id": "mobility-wgan",
+    "title": "WEATHER-CONDITIONED MOBILITY ML",
+    "tech_stack": "Python · PyTorch · GIS",
+    "description": "Generative and deep-learning approaches to spatial mobility under environmental conditions; manuscript in preparation.",
+    "theme": "pink",
+    "categories": ["Spatial AI", "Research"],
+    "status": "Research",
+    "featured": false,
+    "sort": 8
+  },
+  {
+    "id": "rto-mobility",
+    "title": "RETURN-TO-OFFICE & MOBILITY",
+    "tech_stack": "Python · GIS · interrupted time series",
+    "description": "Spatial–temporal analysis of commuting responses to federal return-to-office policy in Ottawa–Gatineau.",
+    "theme": "pink",
+    "categories": ["Research", "Transportation"],
+    "status": "Thesis chapter",
+    "featured": false,
+    "sort": 9
+  },
+  {
+    "id": "unveiling-connections",
+    "title": "SPATIAL INTERACTION (UCSB)",
+    "tech_stack": "H3 · LSTM · Python",
+    "description": "Large-scale GPS encounter modeling using hexagonal spatial indexing and sequence learning.",
+    "theme": "pink",
+    "categories": ["Research", "Spatial AI"],
+    "status": "Academic",
+    "featured": false,
+    "sort": 10
+  },
+  {
+    "id": "environmental-colombia",
+    "title": "ENVIRONMENTAL SPATIAL ANALYSIS",
+    "tech_stack": "Python · GIS · ML",
+    "description": "Spatial statistical analysis relating environmental conditions and socioeconomic development indicators.",
+    "theme": "green",
+    "categories": ["Research"],
+    "status": "Undergraduate",
+    "featured": false,
+    "sort": 11
+  },
+  {
+    "id": "uav-remote-sensing",
+    "title": "UAV REMOTE SENSING",
+    "tech_stack": "Multispectral · thermal · NDVI",
+    "description": "UAS sensor integration, vegetation monitoring, and geospatial analysis from aerial platforms.",
+    "theme": "green",
+    "categories": ["Research", "Geospatial Engineering"],
+    "status": "Academic",
+    "featured": false,
+    "sort": 12
+  },
+  {
     "id": "assets-db",
     "title": "WFR ASSETS DB",
-    "tech_stack": "Python / Fast API / PostgreSQL",
-    "description": "Centralized asset management system with RESTful API for internal use, with a beautiful UI.",
-    "theme": "#FFAD00"
+    "tech_stack": "Python · FastAPI · PostgreSQL",
+    "description": "Team inventory and purchasing workflow with SQL-accessible asset management and UI.",
+    "theme": "#FFAD00",
+    "categories": ["Engineering Leadership"],
+    "status": "Team tool",
+    "featured": false,
+    "sort": 13
   },
   {
     "id": "scraper",
     "title": "AUTO-SCRAPER + SPATIAL DB",
-    "tech_stack": "Selenium / PostGIS / Docker / Flask",
-    "description": "Automated web scraping pipeline with spatial database for geospatial market research and analysis.",
-    "theme": "amber"
+    "tech_stack": "PostGIS · Docker · Flask",
+    "description": "Docker-based geospatial platform for automated collection, geocoding, and spatial analysis.",
+    "theme": "amber",
+    "categories": ["Geospatial Engineering", "Web GIS"],
+    "status": "Open source",
+    "featured": false,
+    "sort": 14
+  },
+  {
+    "id": "city-sim",
+    "title": "MUNICIPAL OPERATIONS SIM",
+    "tech_stack": "Godot · OSM · GIS (exploratory)",
+    "description": "Independent experimental municipal operations simulation—personal project, not employer-affiliated.",
+    "theme": "amber",
+    "categories": ["Independent Development"],
+    "status": "Early development",
+    "featured": false,
+    "sort": 15
   }
 ]

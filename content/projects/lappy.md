@@ -1,15 +1,21 @@
-### LAPPY — AI Data Analysis Bot
-**Western Formula Racing | Python / LangGraph / Slack / Gemini / Cohere**
+### LAPPY — Natural language telemetry analytics
+**Western Formula Racing · Python · LangGraph · Slack · LLMs**
 
-AI-powered data analysis agent for the WFR telemetry team. Engineers ask questions in plain English via Slack; Lappy generates Python code in a sandboxed environment, queries TimescaleDB, and returns plots and insights directly to the channel.
+Natural-language interface allowing engineers to query and visualize vehicle telemetry without writing code—reducing barriers to data-driven decisions within existing team communication workflows.
+
+### Objectives
+- Improve accessibility of engineering telemetry data
+- Enable analytical queries in plain language
+- Return plots and summaries directly in Slack
 
 ### Architecture
-- Custom Python package (`Slicks`) for secure TimescaleDB access
-- LangGraph self-directed feedback loops for iterative code correction
-- Two RAG systems: sensor/run context RAG (resolves ambiguous references like "front left temp from last Thursday") and feedback-loop RAG (stores approved queries for future reuse)
-- Gemini + Cohere APIs for code generation and embedding
+- Secure database access layer for time-series telemetry
+- Agent workflows for code generation, execution, and iterative correction
+- Retrieval-augmented context for sensors, runs, and validated query patterns
 
-### Impact
-- First time non-coding engineers on the team did analysis beyond Excel
-- Continuously improving hit rate through engineer-validated query memory
-- Core part of the first fully validated DAQ system WFR has had
+### Technologies
+Python, natural-language processing, large language models, APIs, Slack integration, data visualization.
+
+<div class="mt-6 mb-2">
+<img src="content/projects-assets/Lappy-INV.png" alt="Laptop showing the Lappy telemetry interface used by Western Formula Racing" class="w-full rounded border border-gray-700">
+</div>

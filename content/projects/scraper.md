@@ -46,7 +46,7 @@
 <h3>// TECHNICAL HIGHLIGHTS</h3>
 <p><strong>Dual Coordinate System Support:</strong> Automatically manages both global WGS-84 (EPSG:4326) and national standard GCJ-02 (EPSG:4490) coordinate systems with automated transformation algorithms.</p>
 
-<p><strong>Automated Geocoding:</strong> Flask-based background service converts addresses to coordinates using the Amap API, running automatically within 10 seconds of new data entry.</p>
+<p><strong>Automated Geocoding:</strong> A Flask service converts addresses to coordinates through a geocoding API after new records are added.</p>
 
 <p><strong>Spatial Analysis:</strong> PostGIS-powered queries enable complex geospatial operations like proximity searches, distance calculations, and spatial relationships.</p>
 
